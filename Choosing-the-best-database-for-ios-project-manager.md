@@ -79,15 +79,15 @@
 아래의 고민 포인트를 토대로 고민해봅시다.
 ---
 
-> 내부 DB와 외부 DB를 나눠야 하나??
-> - 내부 DB: CoreData, SQLite, Realm
-> - 외부 DB: firebase, dropbox, MongoDB, iCloud
-1안: 내부DB: Realm, 외부: iCloud
-2안: 내부DB: CoreData, 외부: iCloud
-3안: 내부DB: Realm, 외부: firebase
-**iCloud - 개발자 계정 필요**
-그럼 연동은 어떻게??
-일정 시간마다 내부DB에 있는 것을 외부DB로 업데이트 해주는 방식으로??
-default 저장은 내부DB??
-그럼 내부DB는 어떤 DB를 사용할 것인가?
-그 DB는 외부 DB와 호환에 문제가 되나??
+> 내부 DB와 외부 DB를 나눠야 하나??  
+> - 내부 DB: CoreData, SQLite, Realm  
+> - 외부 DB: firebase, dropbox, MongoDB, iCloud  
+1안: 내부DB: Realm, 외부: iCloud  
+2안: 내부DB: CoreData, 외부: iCloud  
+3안: 내부DB: Realm, 외부: firebase  
+**iCloud - 개발자 계정 필요**  
+그럼 연동은 어떻게??  
+일정 시간마다 내부DB에 있는 것을 외부DB로 업데이트 해주는 방식으로??  
+default 저장은 내부DB??  
+그럼 내부DB는 어떤 DB를 사용할 것인가?  
+그 DB는 외부 DB와 호환에 문제가 되나??  
